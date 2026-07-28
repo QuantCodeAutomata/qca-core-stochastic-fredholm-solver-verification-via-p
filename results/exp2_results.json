@@ -1,0 +1,37 @@
+{
+  "scenario_1_zero_kernels": {
+    "disc_avg_from_expected": 0.0,
+    "consistency_error": 0.0
+  },
+  "scenario_2_nontrivial_kernels": [
+    {
+      "N": 2,
+      "avg_discrepancy": 1.4496081298308421e-16,
+      "max_discrepancy": 1.54071621578643e-16,
+      "bar_consistency": 1.132712663472214e-16,
+      "consistency_error": 8.805879098776886e-17
+    },
+    {
+      "N": 5,
+      "avg_discrepancy": 1.686885362557882e-16,
+      "max_discrepancy": 2.208705627541359e-16,
+      "bar_consistency": 1.2559206282457288e-16,
+      "consistency_error": 1.0909742002592507e-16
+    },
+    {
+      "N": 10,
+      "avg_discrepancy": 2.0139400756089082e-16,
+      "max_discrepancy": 2.6963652460417555e-16,
+      "bar_consistency": 1.1726525403087168e-16,
+      "consistency_error": 9.350787104580047e-17
+    }
+  ],
+  "scenario_3_nash_deviation": {
+    "deviation_gaps": [
+      1.7965642600859853e-32,
+      1.9316629462175585e-32,
+      1.5113341926435066e-32
+    ],
+    "consistency_error": 1.320943802595264e-16
+  }
+}

@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+*.so
+*.DS_Store
+.ipynb_checkpoints/
+*.log
+# raw market data fetches (not requested deliverables)
+data/*.csv
+data/*.json
+data/*.parquet
